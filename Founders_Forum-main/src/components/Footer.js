@@ -125,7 +125,7 @@ const Footer = () => {
           <p className="text-secondary-500 text-sm mt-2">
             Developed by{' '}
             <span className="text-primary-300 font-semibold hover:text-primary-200 transition-colors duration-300">
-              Sandeep Kumar
+              Hemant Meena
             </span>
           </p>
         </div>
